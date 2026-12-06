@@ -1,7 +1,7 @@
 # Excel-IMS [Automated Inventory Management System] 
 Microsoft Excel | Problem Statement, Build Steps, and Submission Standard
 
-# YOUR ROLE
+# ROLE
 Inventory and Operations Analyst	
 # PRIMARY TOOL
 Microsoft Excel
