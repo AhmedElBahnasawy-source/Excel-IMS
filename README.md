@@ -23,11 +23,11 @@ Build the project from the supplied source data and produce a dependable analyti
 4.	How do purchasing, sales, and remaining stock reconcile at product level?
 5.	Can a user add new purchase or sales transactions without breaking formulas, pivots, or the dashboard?
 # 2. Data Sources and Analysis Grain
-# Asset                                    Role in the project                                             	Student action
-Customers_data.csv	               Customer master: 10,000 records	               Import as a structured Customers table; validate Customer_ID uniqueness and contact fields.
-products_data.csv                	Product and price master: 250 records         	Import as Products; standardize Supplier_ID/Vendor_ID naming before lookup logic.
-suppliers_data.csv	               Supplier master: 250 product-supplier rows    	Import as Vendors/Suppliers; distinguish the vendor key from product attributes.
-INVENTORY MANAGEMENT SYSTEM.xlsx	 Reference workbook and final-state example    	Rebuild or audit the model; do not depend on unexplained hard-coded values.
+# Asset | Role in the project |	Student action
+* Customers_data.csv | Customer master: 10,000 records | Import as a structured Customers table; validate Customer_ID uniqueness and contact fields.
+products_data.csv |	Product and price master: 250 records | Import as Products; standardize Supplier_ID/Vendor_ID naming before lookup logic.
+suppliers_data.csv	| Supplier master: 250 product-supplier rows | Import as Vendors/Suppliers; distinguish the vendor key from product attributes.
+INVENTORY MANAGEMENT SYSTEM.xlsx | Reference workbook and final-state example | Rebuild or audit the model; do not depend on unexplained hard-coded values.
 
 # Required grain and keys
 Entity / output	Expected grain or key rule
