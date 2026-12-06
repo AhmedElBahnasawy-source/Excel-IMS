@@ -1,17 +1,16 @@
 # Excel-IMS
-Automated Inventory Management System [Microsoft Excel | Problem Statement, Build Steps, and Submission Standard]
-
-FINAL PROJECT  •  STUDENT BRIEF
-Automated Inventory Management System
+# Automated Inventory Management System 
 Microsoft Excel | Problem Statement, Build Steps, and Submission Standard
 
-YOUR ROLE
-Inventory and Operations Analyst	PRIMARY TOOL
+# YOUR ROLE
+Inventory and Operations Analyst	
+# PRIMARY TOOL
 Microsoft Excel
-SOURCE PACKAGE
-Files supplied in the Automated-Inventory-Management-System-main project folder	FINAL HAND-IN
+# SOURCE PACKAGE
+Files supplied in the Automated-Inventory-Management-System-main project folder	
+# FINAL HAND-IN
 Working project file + documented evidence + concise insight summary
-Create an Excel-based inventory control solution that links master data, purchase and sales transactions, stock balances, reorder alerts, pivot analysis, and an executive dashboard.
+# Create an Excel-based inventory control solution that links master data, purchase and sales transactions, stock balances, reorder alerts, pivot analysis, and an executive dashboard.
 
  1. Project Overview
 Create an Excel-based inventory control solution that links master data, purchase and sales transactions, stock balances, reorder alerts, pivot analysis, and an executive dashboard.
