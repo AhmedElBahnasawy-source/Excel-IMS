@@ -12,24 +12,24 @@ Files supplied in the Automated-Inventory-Management-System-main project folder
 Working project file + documented evidence + concise insight summary
 # Create an Excel-based inventory control solution that links master data, purchase and sales transactions, stock balances, reorder alerts, pivot analysis, and an executive dashboard.
 
- 1. Project Overview
+# 1. Project Overview
 Create an Excel-based inventory control solution that links master data, purchase and sales transactions, stock balances, reorder alerts, pivot analysis, and an executive dashboard.
-Your assignment
+# Your assignment
 Build the project from the supplied source data and produce a dependable analytical result that a business user can navigate, validate, and use for decisions. The finished files already present in the folder may be inspected for context, but your submission must be reproducible and must not rely on broken local paths or hidden manual fixes.
-Business questions to answer
+#Business questions to answer
 1.	What are the total purchase value, sales value, current stock value, and resulting profit/loss position?
 2.	Which products and customers generate the highest sales activity?
 3.	Which products are below the reorder threshold, and which supplier should be contacted?
 4.	How do purchasing, sales, and remaining stock reconcile at product level?
 5.	Can a user add new purchase or sales transactions without breaking formulas, pivots, or the dashboard?
-2. Data Sources and Analysis Grain
-Asset	Role in the project	Student action
-Customers_data.csv	Customer master: 10,000 records	Import as a structured Customers table; validate Customer_ID uniqueness and contact fields.
-products_data.csv	Product and price master: 250 records	Import as Products; standardize Supplier_ID/Vendor_ID naming before lookup logic.
-suppliers_data.csv	Supplier master: 250 product-supplier rows	Import as Vendors/Suppliers; distinguish the vendor key from product attributes.
-INVENTORY MANAGEMENT SYSTEM.xlsx	Reference workbook and final-state example	Rebuild or audit the model; do not depend on unexplained hard-coded values.
+# 2. Data Sources and Analysis Grain
+# Asset                                    Role in the project                                             	Student action
+Customers_data.csv	               Customer master: 10,000 records	               Import as a structured Customers table; validate Customer_ID uniqueness and contact fields.
+products_data.csv                	Product and price master: 250 records         	Import as Products; standardize Supplier_ID/Vendor_ID naming before lookup logic.
+suppliers_data.csv	               Supplier master: 250 product-supplier rows    	Import as Vendors/Suppliers; distinguish the vendor key from product attributes.
+INVENTORY MANAGEMENT SYSTEM.xlsx	 Reference workbook and final-state example    	Rebuild or audit the model; do not depend on unexplained hard-coded values.
 
-Required grain and keys
+# Required grain and keys
 Entity / output	Expected grain or key rule
 Customers	One row per Customer_ID.
 Products	One row per Product_ID with selling price, purchasing price, category, and supplier key.
